@@ -1,0 +1,8 @@
+C:\Users\stefany.cbarbosa\source\repos\ExerciciosdoAllan\ExerciciosdoAllan\obj\Debug\ExerciciosdoAllan.csproj.AssemblyReference.cache
+C:\Users\stefany.cbarbosa\source\repos\ExerciciosdoAllan\ExerciciosdoAllan\obj\Debug\ExerciciosdoAllan.csproj.CoreCompileInputs.cache
+C:\Users\stefany.cbarbosa\source\repos\ExerciciosdoAllan\ExerciciosdoAllan\bin\Debug\ExerciciosdoAllan.exe.config
+C:\Users\stefany.cbarbosa\source\repos\ExerciciosdoAllan\ExerciciosdoAllan\bin\Debug\ExerciciosdoAllan.exe
+C:\Users\stefany.cbarbosa\source\repos\ExerciciosdoAllan\ExerciciosdoAllan\bin\Debug\ExerciciosdoAllan.pdb
+C:\Users\stefany.cbarbosa\source\repos\ExerciciosdoAllan\ExerciciosdoAllan\obj\Debug\ExerciciosdoAllan.exe
+C:\Users\stefany.cbarbosa\source\repos\ExerciciosdoAllan\ExerciciosdoAllan\obj\Debug\ExerciciosdoAllan.pdb
+C:\Users\stefany.cbarbosa\source\repos\ExerciciosdoAllan\ExerciciosdoAllan\obj\Debug\ExerciciosdoAllan.exe.config
